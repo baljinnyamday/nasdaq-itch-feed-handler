@@ -1,0 +1,28 @@
+# Build artifacts
+build/
+cmake-build-*/
+.cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Compiled
+*.o
+*.a
+*.so
+*.dylib
+
+# Debug
+*.dSYM/
+
+# macOS
+.DS_Store
+
+# Agent instructions (personal)
+CLAUDE.md
+AGENTS.md
+.claude/
